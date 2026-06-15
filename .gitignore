@@ -1,0 +1,17 @@
+.env*
+!*.env.example
+
+NextTalent-Frontend/node_modules/
+NextTalent-Frontend/dist/
+NextTalent-Frontend/build/
+NextTalent-Frontend/.vite/
+
+NextTalent-Backend/target/
+NextTalent-Backend/*.log
+
+.idea/
+.vscode/
+*.iml
+
+.DS_Store
+Thumbs.db
